@@ -12,6 +12,7 @@ test: build
 		echo "gcc: $$(gcc --version | head -1)"; \
 		ls /usr/lib/crt1.o /usr/lib/crti.o /usr/lib/crtn.o; \
 		echo "int main(){return 0;}" | gcc -m32 -x c -o /dev/null -; \
+		echo "int main(){return 0;}" | gcc -m32 -static -x c -o /dev/null -; \
 		echo "int main(){return 0;}" | g++ -m32 -x c++ -o /dev/null -; \
 		echo "all tests passed"'
 
